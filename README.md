@@ -4,6 +4,11 @@
 [![All Contributors](https://img.shields.io/badge/all_contributors-2-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
+> [!WARNING]
+> **No longer maintained.** This repository is archived and these packages won't receive further updates. They still install, but they target an old toolchain (Node 14, esbuild 0.12).
+>
+> To start a new plugin, use Obsidian's official [sample plugin](https://github.com/obsidianmd/obsidian-sample-plugin). For plugins I currently maintain, see [obsidian.tools](https://obsidian.tools).
+
 An unofficial collection of tools that helps devs build plugins for obsidian
 
 ## Included packages
